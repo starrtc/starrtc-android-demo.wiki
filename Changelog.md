@@ -7,7 +7,7 @@ v1.2.7   2019/05/10
 - 5 音频/视频编码格式选择，新增AAC音频编码支持
 - 6 新增转推rtsp流功能
 - 7 完善StarRTCAudioManager部分功能，增加静音开关和扬声器开关
-- 8 voip增加错过来电回调（onMiss）
+- 8 voip增加错过来电回调（onMiss）\n
 voip增加语音呼叫
 voip增加传输状态（P2P直连、服务器中转）回调
 
