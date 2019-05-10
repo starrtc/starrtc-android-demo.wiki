@@ -8,11 +8,11 @@ v1.2.7   2019/05/10
 - 6 新增转推rtsp流功能
 - 7 完善StarRTCAudioManager部分功能，增加静音开关和扬声器开关
 - 8 voip增加错过来电回调（onMiss）
-    voip增加语音呼叫
-    voip增加传输状态（P2P直连、服务器中转）回调
+voip增加语音呼叫
+voip增加传输状态（P2P直连、服务器中转）回调
 
 - 9 demo AndroidStudio升级到3.4
-  demo 启动service监听Voip呼叫消息
+demo 启动service监听Voip呼叫消息
 
 v1.2.6   2019/03/29
 ---
