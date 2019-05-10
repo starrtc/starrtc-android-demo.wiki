@@ -7,12 +7,8 @@ v1.2.7   2019/05/10
 - 5 音频/视频编码格式选择，新增AAC音频编码支持
 - 6 新增转推rtsp流功能
 - 7 完善StarRTCAudioManager部分功能，增加静音开关和扬声器开关
-- 8 voip增加错过来电回调（onMiss）/n
-voip增加语音呼叫
-voip增加传输状态（P2P直连、服务器中转）回调
-
-- 9 demo AndroidStudio升级到3.4
-demo 启动service监听Voip呼叫消息
+- 8 voip增加错过来电回调（onMiss）,增加语音呼叫,增加传输状态（P2P直连、服务器中转）回调
+- 9 demo项目开发环境升级 AndroidStudio升级到3.4,启动service监听Voip呼叫消息(保住这个service不死就能再后台运行时收到消息并弹出呼叫界面)
 
 v1.2.6   2019/03/29
 ---
