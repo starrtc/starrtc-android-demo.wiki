@@ -4,7 +4,7 @@ v1.3.0   2019/06/14
 
 原有的美颜管理类改为XHVideoSourceManager
 原有的美颜数据回调类改为XHVideoSourceCallback
-- 2 增加了新的超级对讲机模块
+- 2 增加超级对讲机模块
 
 对应的管理类为 XHSuperRoomManager 
 - 3 修复禁止音频无效的bug
