@@ -1,3 +1,27 @@
+v1.3.2    2019/07/26
+---
+- 1 StarWhitePanel2 新增API 
+
+setImageHost("demo.starrtc.com")
+私有部署后 白板读取图片时拼接URL时使用，可以让白板到指定服务器读取图片
+
+- 2 放开系统通知消息 和 群通知消息的接收
+
+用户可通过Http接口发送系统消息和群消息(详细见服务端文档)
+
+- 3 提供多个视频来源选择 
+
+XHCameraRecorder(采用本机摄像机采集)，XHScreenRecorder(采集本机屏幕图像)，XHCustomRecorder(用户自己采集视频数据后，通过sdk转发)
+以VOIP为例（详细使用方法请参照demo源码）：
+//设置视频来源
+voipManager.setRecorder(new XHCameraRecorder());
+//切换视频来源
+voipManager.resetRecorder(new XHScreenRecorder(this,resultCode,data));
+
+- 4 解决了不设置XHVideoSourceCallback，无法正常使用SDK问题
+
+- 5 demo的VOIP呼叫时增加了预览画面。
+
 v1.3.1 2019/07/05
 ---
 - 1 整理AEC相关内容
