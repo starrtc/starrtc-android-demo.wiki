@@ -28,3 +28,7 @@
 1. RTMP推流测试：
 打开安卓示例app，新建一个会议室，点击右上角的“RTMP”按钮进行推流，填上RTMP URL后，点击推流即可（默认的推流地址为rtmp://123.103.93.74/live/starrtc，由于线上rtmp服务可能有多人同时使用，建议将starrtc换成自定义名称后再推流，比如换成test，则最终的rtmp url为rtmp://123.103.93.74/live/test）。然后用第3方播放器如VLC就可以打开该RTMP URL观看会议画面了。
 
+2. 画笔测试
+打开安卓示例app，新建一个直播，点击左下角铅笔形状的按钮，即可进行画笔测试。
+
+![](https://raw.githubusercontent.com/elesos/assets/master/work/pen.png)
