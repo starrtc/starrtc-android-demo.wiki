@@ -24,3 +24,7 @@
 * NS（噪声抑制）：打开后使用webRTC 的audio processing module进行软件噪声抑制
 
 * voip p2p模式：打开后，一对一视频时，p2p与服务器中转会自动的无缝切换。默认为服务器中转。p2p打洞成功后在示例程序的右上方会有一个绿色小方框：![](https://raw.githubusercontent.com/elesos/assets/master/work/p2p.png)
+
+1. RTMP推流测试：
+打开安卓示例app，新建一个会议室，点击右上角的“RTMP”按钮进行推流，填上RTMP URL后，点击推流即可（默认的推流地址为rtmp://123.103.93.74/live/starrtc，由于线上rtmp服务可能有多人同时使用，建议将starrtc换成自定义名称后再推流，比如换成test，则最终的rtmp url为rtmp://123.103.93.74/live/test）。然后用第3方播放器如VLC就可以打开该RTMP URL观看会议画面了。
+
