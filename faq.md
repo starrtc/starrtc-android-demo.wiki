@@ -22,3 +22,7 @@ Android端常见问题
 
 - 使用SDK后,无法看到视频画面<br/>
 记得要在Manifest里设置一下,android:hardwareAccelerated=“true”
+Android端可以实现的功能指导
+---
+- 请问android语音会议怎么收到语音会议邀请通知？
+发一条自定义的IM消息，带上会议的ID，接收到的人显示受到邀请的界面  然后就跟主动加入一样了
