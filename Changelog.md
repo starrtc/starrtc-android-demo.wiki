@@ -1,4 +1,4 @@
-v1.3.3     2019/10/29
+v1.3.3     2019/10/30
 ---
 - 1、Demo优化，Demo设置中增加几个获取列表的接口配置。
 
@@ -19,6 +19,8 @@ v1.3.3     2019/10/29
 - 9、优化，增加互动直播中changeToAudience和changeToBroadcaster两个方法的结果回调。
 
 - 10、优化，XHCustomConfig.getInstance方法增加一个参数，解决initSDK之前调用部分方法导致崩溃的问题。
+
+
 
 v1.3.2    2019/07/26
 ---
