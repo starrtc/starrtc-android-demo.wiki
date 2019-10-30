@@ -1,3 +1,16 @@
+v1.3.3     2019/10/29
+---
+-1、Demo优化，Demo设置中增加几个获取列表的接口配置。
+-2、Bug修复，优化若干个内存泄漏问题。
+-3、新增功能，IXHChatManagerListener增加系统消息专用回调方法onReceivedSystemMessage。
+-4、新增功能，可在直播、对讲、小班课、视频会议的同时，接听一对一视频通话。
+-5、Bug修复，解决RNN降噪引起的崩溃问题。
+-6、功能优化，可根据需要自行配置是否开启AEC,AGC,NS,RNN等音频处理模块。
+-7、Bug修复，修复sendPrivateMessage时不是目标用户也能收到消息的问题。
+-8、优化，白板功能优化，解决一边画另一边清除导致的崩溃问题，publish方法的参数有调整，具体细节请参照demo源码。
+-9、优化，增加互动直播中changeToAudience和changeToBroadcaster两个方法的结果回调。
+-10、优化，XHCustomConfig.getInstance方法增加一个参数，解决initSDK之前调用部分方法导致崩溃的问题。
+
 v1.3.2    2019/07/26
 ---
 - 1 StarWhitePanel2 新增API 
