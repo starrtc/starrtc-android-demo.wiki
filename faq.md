@@ -9,6 +9,8 @@
 
 Android端常见问题
 ---
+- StarRTC的ID从哪儿来？<br/>
+用于登录的ID需要用户自己生成，可以用数字和字母，不允许使用特殊符号，长度小于等于32位。
 - STAR_VIDEO_CONFIG_360BW_640BH_180SW_320SH 这个代表的分辨率是多少？<br/>
 大图360x640, 小图180x320， BW=big width，SH=small height<br/>
 - 请问VoIP语音在通话过程中能否切换网络继续通话（WiFi切换4G 4G切换WiFi）？<br/>
