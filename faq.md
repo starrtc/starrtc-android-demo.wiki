@@ -9,6 +9,16 @@
 
 Android端常见问题
 ---
+- StarRTC如何对接第三方的流？<br/>
+我们的服务端程序里有liveProxyServer这个服务，通过这个服务可以实现推拉流的功能。<br/>
+这里提供了几个http的接口,你可以在demo的设置里 找到“第三方流测试”，就是关于这部分的演示。<br/> 
+然后按照demo的流程看看源码,应该能了解个七八成。有问题再到大群里咨询反馈。
+- 想对音视频数据进行处理，SDK能否拿到采集的音视频数据？<br/>
+加一行代码就能拿到自己采集的音视频数据<br/>
+XHVideoSourceManager.getInstance().setVideoSourceCallback(new DemoVideoSourceCallback());<br/>
+- 想通过别的方法采集视频，再用StarRTC传输<br/>
+正常使用StarRTC SDK 采集的使用的是XHCameraRecorder来采集视频数据。<br\>
+想自定义传输内容 就把这个替换成XHCustomRecorder,然后通过fillData方法 把你要传输的视频数据传给我们就行了<br/>
 - StarRTC的ID从哪儿来？<br/>
 用于登录的ID需要用户自己生成，可以用数字和字母，不允许使用特殊符号，长度小于等于32位。
 - STAR_VIDEO_CONFIG_360BW_640BH_180SW_320SH 这个代表的分辨率是多少？<br/>
