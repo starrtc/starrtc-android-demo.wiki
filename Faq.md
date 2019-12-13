@@ -19,6 +19,7 @@ XHVideoSourceManager.getInstance().setVideoSourceCallback(new DemoVideoSourceCal
 - 想通过别的方法采集视频，再用StarRTC传输<br/>
 正常使用StarRTC SDK 采集的使用的是XHCameraRecorder来采集视频数据。<br/>
 想自定义传输内容 就把这个替换成XHCustomRecorder,然后通过fillData方法 把你要传输的视频数据传给我们就行了<br/>
+```java
         final XHCustomRecorder recorder = new XHCustomRecorder(480,480,0,false);//参数为采集到的视频宽，采集到的视频高，需要旋转的角度，是否需要镜像
         voipManager.setRecorder(recorder);
 
@@ -33,6 +34,7 @@ XHVideoSourceManager.getInstance().setVideoSourceCallback(new DemoVideoSourceCal
                 }
             }
         }).start();
+```
 - StarRTC的ID从哪儿来？<br/>
 用于登录的ID需要用户自己生成，可以用数字和字母，不允许使用特殊符号，长度小于等于32位。
 - STAR_VIDEO_CONFIG_360BW_640BH_180SW_320SH 这个代表的分辨率是多少？<br/>
