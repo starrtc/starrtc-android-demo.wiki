@@ -17,8 +17,22 @@ Android端常见问题
 加一行代码就能拿到自己采集的音视频数据<br/>
 XHVideoSourceManager.getInstance().setVideoSourceCallback(new DemoVideoSourceCallback());<br/>
 - 想通过别的方法采集视频，再用StarRTC传输<br/>
-正常使用StarRTC SDK 采集的使用的是XHCameraRecorder来采集视频数据。<br\>
+正常使用StarRTC SDK 采集的使用的是XHCameraRecorder来采集视频数据。<br/>
 想自定义传输内容 就把这个替换成XHCustomRecorder,然后通过fillData方法 把你要传输的视频数据传给我们就行了<br/>
+        final XHCustomRecorder recorder = new XHCustomRecorder(480,480,0,false);//参数为采集到的视频宽，采集到的视频高，需要旋转的角度，是否需要镜像
+        voipManager.setRecorder(recorder);
+
+        //呼叫接通后 启动采集线程
+        new Thread(new Runnable() {
+            @Override
+            public void run() {
+                while(true){
+                    byte[] frameData = new byte[]{};
+                    //frameData就是你采集到的视频数据
+                    recorder.fillData_NV21(frameData);
+                }
+            }
+        }).start();
 - StarRTC的ID从哪儿来？<br/>
 用于登录的ID需要用户自己生成，可以用数字和字母，不允许使用特殊符号，长度小于等于32位。
 - STAR_VIDEO_CONFIG_360BW_640BH_180SW_320SH 这个代表的分辨率是多少？<br/>
