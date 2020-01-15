@@ -1,3 +1,10 @@
+v1.3.6     2020/01/15
+---
+- 1、增加64位so
+
+- 2、解决大家反馈的超级对讲一些问题
+
+
 v1.3.5     2019/12/30
 ---
 - 1、增加新的SDK状态XHConstants.XHSDKConnectionState.SDKConnectionDeath，这个状态下sdk无法自动重连IM服务，需要用户手动重新登录
